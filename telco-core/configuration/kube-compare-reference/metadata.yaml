@@ -171,8 +171,8 @@ parts:
               perField:
                 - pathToKey: data."config.yaml"
                   inlineDiffFunc: capturegroups
-          - path: optional/other/worker-load-kernel-modules.yaml
           - path: optional/other/sctp_module_mc.yaml
+          - path: optional/other/worker-load-kernel-modules.yaml
       - name: precache
         anyOf:
           - path: optional/other/precache/controlplane-olm-pinned-images.yaml
