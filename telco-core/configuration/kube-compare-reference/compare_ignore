@@ -23,6 +23,9 @@ infrastructure.yaml
 optional/networking/sriov/SriovNetworkPoolConfig.yaml
 required/networking/metallb/service.yaml
 
+# Managed by install/clusterinstance/extra-manifests, not reference-crs:
+optional/other/sctp_module_mc.yaml
+
 # These are examples only. Customer will provide their own
 # based on cluster topology and desired MCP partitioning.
 custom-manifests/mcp-worker-1.yaml
