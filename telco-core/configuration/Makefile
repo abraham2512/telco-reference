@@ -1,5 +1,5 @@
 .PHONY: check
-check: compare_crs missing_crs
+check: compare_crs missing_crs check_sctp_kube_compare
 
 
 .PHONY: compare_crs
@@ -16,3 +16,6 @@ compare_crs:
 missing_crs:
 	./compare.sh reference-crs kube-compare-reference kube-compare-reference/compare_ignore
 
+.PHONY: check_sctp_kube_compare
+check_sctp_kube_compare:
+	diff -u ../install/clusterinstance/extra-manifests/sctp_module_mc.yaml kube-compare-reference/optional/other/sctp_module_mc.yaml
